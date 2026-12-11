@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /merci
+Sitemap: https://comptapro.be/sitemap.xml
