@@ -314,7 +314,7 @@ def build():
   {video("hero.mp4", "hero-poster.jpg")}
   <div class="hero-content">
     <span class="badge">{icon("badge-check", "ico ico-sm")}Expert-comptable &amp; fiscaliste agréé ITAA</span>
-    <h1>La comptabilité et la fiscalité de votre entreprise confiées à un expert.</h1>
+    <h1>Votre expert-comptable à Bruxelles&nbsp;: un seul interlocuteur, des prix annoncés d'avance.</h1>
     <p>ComptaPro accompagne les indépendants, sociétés, professions libérales et PME avec une comptabilité rigoureuse, des conseils fiscaux clairs et un suivi moderne, réactif et personnalisé.</p>
     <div class="btn-row">
       <a class="btn btn-teal" href="{RDV}">Prendre rendez-vous</a>
